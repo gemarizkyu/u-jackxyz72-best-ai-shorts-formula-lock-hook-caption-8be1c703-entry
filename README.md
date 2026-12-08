@@ -32,4 +32,4 @@ Deterministic: fixed text, no input, no clock, no randomness, no network. Requir
 
 MIT — see [LICENSE](LICENSE).
 
-<sub>Entered on [make.fun](https://make.fun/r/yyra59b6)</sub>
+<sub>Entered on [make.fun](https://make.fun/r/yyra59b6) — ref=yyra59b6</sub>
